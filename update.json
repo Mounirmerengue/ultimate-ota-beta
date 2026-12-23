@@ -1,14 +1,14 @@
 {
-    "version": "10.2.0",
-    "build": 31228,
-    "apkUrl": "https://github.com/Mounirmerengue/ultimate-ota-beta/releases/download/v10.2.0-build31228/ultimateV31228.apk",
+    "version": "10.3.0",
+    "build": 31296,
+    "apkUrl": "https://github.com/Mounirmerengue/ultimate-ota-beta/releases/download/v10.3.0-build31296/ultimateV31296.apk",
     "apkUrls": {
-        "arm64-v8a": "https://github.com/Mounirmerengue/ultimate-ota-beta/releases/download/v10.2.0-build31228/ultimateV31228-arm64-v8a.apk",
-        "armeabi-v7a": "https://github.com/Mounirmerengue/ultimate-ota-beta/releases/download/v10.2.0-build31228/ultimateV31228-armeabi-v7a.apk",
-        "x86_64": "https://github.com/Mounirmerengue/ultimate-ota-beta/releases/download/v10.2.0-build31228/ultimateV31228-x86_64.apk"
+        "arm64-v8a": "https://github.com/Mounirmerengue/ultimate-ota-beta/releases/download/v10.3.0-build31296/ultimateV31296-arm64-v8a.apk",
+        "armeabi-v7a": "https://github.com/Mounirmerengue/ultimate-ota-beta/releases/download/v10.3.0-build31296/ultimateV31296-armeabi-v7a.apk",
+        "x86_64": "https://github.com/Mounirmerengue/ultimate-ota-beta/releases/download/v10.3.0-build31296/ultimateV31296-x86_64.apk"
     },
-    "apkBuilds": { "arm64-v8a": 31228, "armeabi-v7a": 31228, "x86_64": 31228 },
-    "firestickApkUrl": "https://github.com/Mounirmerengue/ultimate-ota-beta/releases/download/v10.2.0-build31228/Noria-FireTV-Compat.apk",
+    "apkBuilds": { "arm64-v8a": 31296, "armeabi-v7a": 31296, "x86_64": 31296 },
+    "firestickApkUrl": "https://github.com/Mounirmerengue/ultimate-ota-beta/releases/download/v10.3.0-build31296/Noria-FireTV-Compat.apk",
     "changelog": "Améliorations et corrections de bugs.",
     "mandatory": false
 }
